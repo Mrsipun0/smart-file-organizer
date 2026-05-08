@@ -1,0 +1,77 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI';
+  background: linear-gradient(135deg, #0f172a, #020617);
+  color: white;
+}
+
+.app {
+  max-width: 500px;
+  margin: auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.upload-card {
+  background: rgba(255,255,255,0.05);
+  padding: 20px;
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+}
+
+.drop-area {
+  border: 2px dashed #38bdf8;
+  padding: 20px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.drop-area.hover {
+  background: rgba(56,189,248,0.2);
+}
+
+button {
+  margin-top: 10px;
+  padding: 10px;
+  background: #38bdf8;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.upload-btn {
+  width: 100%;
+  background: #22c55e;
+}
+
+.progress {
+  height: 8px;
+  background: #334155;
+  margin-top: 10px;
+  border-radius: 5px;
+}
+
+#progressBar {
+  height: 100%;
+  width: 0%;
+  background: #22c55e;
+  border-radius: 5px;
+}
+
+.file-item {
+  display: flex;
+  justify-content: space-between;
+  background: rgba(255,255,255,0.1);
+  margin-top: 10px;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.remove {
+  color: red;
+  cursor: pointer;
+}
+
+.history {
+  margin-top: 20px;
+}

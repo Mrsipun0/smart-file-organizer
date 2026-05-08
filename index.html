@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart File Organizer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+  <h1>📁 Smart File Organizer</h1>
+
+  <div class="upload-card">
+    <div id="dropArea" class="drop-area">
+      <p>Drag & Drop Files</p>
+      <span>or</span>
+      <button onclick="fileInput.click()">Browse</button>
+      <input type="file" id="fileInput" hidden>
+    </div>
+
+    <div id="previewContainer"></div>
+
+    <button class="upload-btn" onclick="uploadFile()">Upload</button>
+
+    <div class="progress">
+      <div id="progressBar"></div>
+    </div>
+
+    <div id="status"></div>
+  </div>
+
+  <div class="history">
+    <h2>📜 Upload History</h2>
+    <ul id="historyList"></ul>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
